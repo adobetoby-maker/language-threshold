@@ -147,7 +147,8 @@ export default function Nav() {
             Founder
           </Link>
           <a
-            href={APP_URL}
+            href={pathname === '/' ? '#first-free-lesson' : APP_URL}
+            onClick={() => setMenuOpen(false)}
             className="hidden min-[360px]:inline-flex rounded-full px-3 sm:px-4 py-2 text-[14px] sm:text-[16px] font-semibold tracking-normal text-black hover:opacity-90 transition-opacity"
             style={{ backgroundColor: GOLD }}
           >
@@ -213,7 +214,8 @@ export default function Nav() {
             🕊️ Missionary Log In — Save Progress
           </Link>
           <a
-            href={APP_URL}
+            href={pathname === '/' ? '#first-free-lesson' : APP_URL}
+            onClick={() => setMenuOpen(false)}
             className="col-span-2 mt-1 text-center rounded-full py-3 text-[16px] font-semibold tracking-normal text-black"
             style={{ backgroundColor: GOLD }}
           >
