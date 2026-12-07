@@ -1,8 +1,9 @@
+import FirstLessonDemo from '../components/FirstLessonDemo'
 import AppWalkthroughPreview from '../components/AppWalkthroughPreview'
 import PlanPricing from '../components/PlanPricing'
 import { WhyLearnTeaser } from '../components/why/WhyLearnContent'
-import { useEffect, useRef, lazy, Suspense } from 'react'
-import { motion, useScroll, useTransform } from 'framer-motion'
+import { useEffect, lazy, Suspense } from 'react'
+import { motion } from 'framer-motion'
 import { APP_URL, FREE_PLACEMENT_URL } from '../constants'
 import { CATALOG_COUNTS, CATALOG_LANGUAGES } from '../data/catalogSummary'
 import EnglishForTeams from '../components/EnglishForTeams'
@@ -122,9 +123,6 @@ function LanguageTicker() {
 
 // ── Page ─────────────────────────────────────────────────────────────────────
 export default function Home() {
-  const containerRef = useRef<HTMLDivElement>(null)
-  const { scrollY } = useScroll()
-
   useEffect(() => {
     if (window.location.hash !== '#pricing') return
     const frame = window.requestAnimationFrame(() => {
@@ -132,9 +130,6 @@ export default function Home() {
     })
     return () => window.cancelAnimationFrame(frame)
   }, [])
-
-  const heroY       = useTransform(scrollY, [0, 400], [0, -80])
-  const heroOpacity = useTransform(scrollY, [0, 350], [1, 0])
 
   return (
     <>
@@ -155,17 +150,14 @@ export default function Home() {
       </div>
 
       {/* Page content — scrolls over the fixed globe */}
-      <div ref={containerRef} className="relative z-10 text-white overflow-x-hidden">
+      <div className="relative z-10 text-white overflow-x-hidden">
 
         {/* Hero */}
-        <section className="relative min-h-screen flex items-center justify-center">
+        <section className="relative min-h-screen flex items-center justify-center pb-12 pt-24">
           <div className="absolute inset-0 pointer-events-none"
             style={{ background: 'radial-gradient(ellipse 65% 55% at 50% 55%, rgba(2,4,15,0.72) 0%, transparent 100%)' }} />
 
-          <motion.div
-            style={{ y: heroY, opacity: heroOpacity }}
-            className="relative z-10 text-center px-6 max-w-3xl"
-          >
+          <div className="relative z-10 w-full max-w-3xl px-5 text-center">
             <motion.p
               initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3, duration: 0.8 }}
@@ -185,6 +177,7 @@ export default function Home() {
                 and crew actually speak.
               </span>
             </motion.h1>
+            <FirstLessonDemo />
             <motion.p
               initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.8, duration: 0.8 }}
@@ -199,14 +192,6 @@ export default function Home() {
               className="mt-10 flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center"
             >
               <a
-                href={APP_URL}
-                className="group relative overflow-hidden rounded-full px-8 py-4 font-mono text-[12px] uppercase tracking-[0.22em] text-black font-semibold hover:shadow-[0_0_40px_rgba(201,168,76,0.4)] transition-all duration-300"
-                style={{ backgroundColor: GOLD }}
-              >
-                <span className="relative z-10">Start Learning Free →</span>
-                <span className="absolute inset-0 bg-amber-300 translate-y-full group-hover:translate-y-0 transition-transform duration-300" />
-              </a>
-              <a
                 href="#categories"
                 className="rounded-full border border-white/20 px-8 py-4 font-mono text-[12px] uppercase tracking-[0.22em] text-white/70 hover:border-white/40 hover:text-white transition-all duration-300"
               >
@@ -216,23 +201,7 @@ export default function Home() {
                 Take a free Spanish placement test →
               </a>
             </motion.div>
-          </motion.div>
-
-          {/* Scroll cue */}
-          <motion.div
-            initial={{ opacity: 0 }} animate={{ opacity: 1 }}
-            transition={{ delay: 2, duration: 1 }}
-            className="absolute bottom-8 left-1/2 -translate-x-1/2"
-          >
-            <motion.div
-              animate={{ y: [0, 8, 0] }}
-              transition={{ duration: 2, repeat: Infinity, ease: 'easeInOut' }}
-              className="flex flex-col items-center gap-2"
-            >
-              <span className="font-mono text-[9px] uppercase tracking-[0.3em] text-white/30">Scroll</span>
-              <div className="h-8 w-px bg-gradient-to-b from-white/30 to-transparent" />
-            </motion.div>
-          </motion.div>
+          </div>
         </section>
 
         {/* Language ticker */}
