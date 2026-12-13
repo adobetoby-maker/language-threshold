@@ -1,3 +1,5 @@
+/university  /university/index.html  200
+/university/*  /university/:splat  200
 /readers/*  /readers/:splat  200
 /readers  /readers/index.html  200
 /*  /index.html  200

@@ -53,6 +53,18 @@
       "destination": "/app-walkthrough/$1"
     },
     {
+      "source": "/university",
+      "destination": "/university/index.html"
+    },
+    {
+      "source": "/university/",
+      "destination": "/university/index.html"
+    },
+    {
+      "source": "/university/(.*)",
+      "destination": "/university/$1"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

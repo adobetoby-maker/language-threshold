@@ -1,7 +1,7 @@
 {
   "/": {
-    "sha256": "de8b20436bbbac9daec37667e9198c53921057a5c516aad6ee3e99226c4507ef",
-    "lastmod": "2026-12-06T21:42:12-07:00"
+    "sha256": "2839daf264ee830cbdb5c3d9b1750274d9fa29b1997e1823871e99fbc9bfd809",
+    "lastmod": "2026-12-13T14:44:23-07:00"
   },
   "/why-learn-with-us": {
     "sha256": "0e9f188a262da27a1c60a570e5f93a2dbafeffe509723760755b4ca2e1b4db57",
@@ -210,5 +210,9 @@
   "/free-downloads/": {
     "sha256": "25c22618956da06bb0e58f2a447df5f7ba6cb96540f9cae3f7c02513b6ce6aca",
     "lastmod": "2026-12-06T21:37:40-07:00"
+  },
+  "/university/": {
+    "sha256": "4d2daa2d338ede029d34bae615b3abbd8e3b25a5fac107c82f183610a98312b9",
+    "lastmod": "2026-12-13T14:44:23-07:00"
   }
 }

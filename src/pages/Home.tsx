@@ -178,6 +178,7 @@ export default function Home() {
               </span>
             </motion.h1>
             <FirstLessonDemo />
+            <a href="/university/" className="mt-4 inline-block text-sm text-amber-200 underline underline-offset-4">Browse free Language Threshold University courses</a>
             <motion.p
               initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.8, duration: 0.8 }}
