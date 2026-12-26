@@ -1,0 +1,9 @@
+@page{size:letter;margin:0}
+*{box-sizing:border-box}body{margin:0;color:#172831;font:11pt Arial,sans-serif}section{padding:12mm 14mm 10mm;height:279mm;position:relative;break-after:page}section:last-child{break-after:auto}
+h1,h2,p{margin:0}h1{font:27pt Georgia,serif;letter-spacing:-.6px;margin-top:4mm}p{color:#4d6268;margin:2mm 0 4mm;font-size:10.3pt}.top,footer{display:flex;justify-content:space-between}.top{font-size:9pt;font-weight:bold;color:#77501c;letter-spacing:1.6px}
+.ln{display:grid;grid-template-columns:10mm 90mm auto 5mm;align-items:center;border-bottom:.5pt solid #dbe2e4;min-height:8.25mm;line-height:1.18;gap:1mm}
+.ja .ln{grid-template-columns:10mm 43mm 41mm 37mm auto 5mm;font-size:10.1pt}
+.ja [lang=ja]{font-family:'Hiragino Sans',sans-serif}.ja strong{font-size:11.1pt;font-weight:500}.ja .ln span:nth-child(3){font-size:9.1pt}.ja .ln span:nth-child(4){font-size:9.6pt}.num{color:#617680;font-size:9pt}
+.box{border:.9pt solid #99a7ab;width:3.3mm;height:3.3mm}.group h2{font:700 13.5pt Georgia,serif;margin:4mm 0 1.5mm;color:#12584e}
+.head,.ja .head{font-size:9pt;color:#3e5968;min-height:6mm;font-weight:bold;border-bottom:1.5pt solid #152c39}.quote{background:#eff5f4;margin:2.5mm 0 3mm;padding:2.3mm 3mm;color:#274858;line-height:1.48;font-size:10.4pt}
+footer{position:absolute;bottom:10mm;left:14mm;right:14mm;padding-top:3mm;border-top:.8pt solid #d1dadc;font-size:9pt;color:#465561}

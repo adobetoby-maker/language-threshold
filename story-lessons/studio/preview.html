@@ -1,0 +1,179 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
+<title>Magic & Fantasy · Language Threshold</title>
+<style>
+:root{color-scheme:dark;--bg:#090f16;--paper:#111d29;--gold:#f0c576;--muted:#a7b6c5;--line:#ffffff1c;--green:#8dd5bc;--iv:#fff7e9;--ser:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 0,#192b3990,transparent 680px),var(--bg);color:var(--iv);font:16px/1.48 -apple-system,BlinkMacSystemFont,Arial,sans-serif;min-height:100svh}button,a,select{font:inherit;color:inherit;touch-action:manipulation;cursor:pointer;text-decoration:none}button,select{border:0;background:transparent;padding:0}button,a,.flex,.seg,header,nav{display:inline-flex;align-items:center;gap:9px}button:disabled{opacity:.45}button,a{transition:background .18s,border-color .18s,color .18s}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--green);outline-offset:4px}svg{height:19px;width:19px;stroke-width:1.75;flex:none}.wrap,main{width:min(1050px,91%);margin:auto}header{display:flex;justify-content:space-between;min-height:77px;gap:14px}.top{background:#080e16db;border-bottom:1px solid var(--line)}.brand{font:600 18px var(--ser);letter-spacing:-.4px}.brand svg{height:35px;width:30px;color:var(--gold)}nav{gap:18px}.seg{gap:0;padding:3px;background:#0003;border:1px solid var(--line);border-radius:30px}.seg button{min-height:34px;border-radius:22px;padding:4px 15px;color:var(--muted);font-size:14px}.seg .on{color:var(--iv);background:#253343;box-shadow:0 1px 6px #0003}.eyebrow{color:var(--gold);letter-spacing:2.2px;text-transform:uppercase;font-size:11px;line-height:1.6;font-weight:700}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--ser);font-weight:500;line-height:1.1;letter-spacing:-.025em}h1{font-size:clamp(34px,4vw,52px)}h2{font-size:30px}h3{font-size:24px}p{color:var(--muted)}.between{display:flex;align-items:center;justify-content:space-between;gap:12px}.heading{margin:32px 0 22px}.heading h1{margin-top:5px}.back,.sub{color:var(--muted);font-size:14px;min-height:40px}.back{margin-top:15px}.back:hover,.sub:hover{color:white}.hero{position:relative;isolation:isolate;--pos:center 34%;min-height:316px;border-radius:23px;overflow:hidden;display:flex;align-items:center;border:1px solid var(--line);background:#162331}
+.hero:before,.shot:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#07111afb 0%,#09111ae6 26%,#09111a44 58%,#09111a01 90%),var(--bgimg) var(--pos,center) /cover}
+.hero .copy{padding:36px 46px;max-width:484px}.hero h2{font-size:clamp(48px,6.6vw,77px);margin:6px 0 2px;letter-spacing:-.045em}.hero .series{font:italic 23px var(--ser);color:#f4dbb5}.hero p{max-width:336px;color:#d7dee4;margin:13px 0 22px;font-size:16px}.btn,.primary,.quiet{min-height:46px;border-radius:13px;padding:10px 17px;justify-content:center;font-size:15px;font-weight:600;line-height:1.3;border:1px solid var(--line);background:#ffffff08}.primary{background:var(--gold);color:#181712;border-color:transparent}.primary:hover{background:#ffda98}.quiet{color:var(--muted);background:transparent;border-color:transparent}.btn:hover,.quiet:hover,.tile:hover,.row:hover{background:#1c2c3d;border-color:#ffffff40}.fill{flex:1}.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.tile,.row,.card{border:1px solid var(--line);border-radius:18px;background:#111c28}.tile{padding:19px;display:flex;flex-direction:column;align-items:stretch;gap:9px;line-height:1.35}.tile h3{font-size:22px}.tile p{font-size:14px}.tile .between{margin-bottom:10px}.tile .between>svg{color:var(--muted)}.medallion{color:var(--c);background:color-mix(in srgb,var(--c) 11%,transparent);border:1px solid color-mix(in srgb,var(--c) 22%,transparent);height:39px;width:39px;display:grid;place-items:center;border-radius:12px}.medallion svg{width:23px;height:23px}.tiny{font-size:13px;color:var(--muted);letter-spacing:.1px}.tile .tiny{margin-top:auto;padding-top:10px}.section{margin:29px 0 16px}.section h2{font-size:26px}.gold,.saved{color:var(--gold)}.green,.success{color:var(--green)}footer{padding:32px 0 22px;font-size:12px;letter-spacing:.3px;color:#91a0ae}main.inner{max-width:850px}.list{display:grid;gap:10px}.row{padding:14px 17px;gap:18px;text-align:left;width:100%;min-height:76px}.row strong{display:block;font-weight:500;font-size:19px}.row img{width:120px;aspect-ratio:1.67;object-fit:cover;border-radius:10px}.row>svg{color:var(--gold)}.row small{display:block;color:var(--muted);font-size:14px}.row .tail{margin-left:auto}.bookhero{margin-top:15px}.bookhero:before{background:linear-gradient(90deg,#07101af7 1%,#07101ab3 42%,#07101a08 92%),var(--bgimg) 46% center /cover}.bookhero .copy{max-width:420px}.bookhero h2{font-size:45px}.card{padding:24px}.bottom{border-top:1px solid var(--line);margin-top:22px;padding-top:18px}.space{margin:16px 0}.study{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(0,1fr);gap:16px;align-items:start}.scene{border-radius:20px;border:1px solid var(--line);background:#101a25;overflow:hidden}.shot{position:relative;isolation:isolate;height:244px;display:flex;flex-direction:column;justify-content:flex-end;padding:21px}.shot:before{background:linear-gradient(0deg,#07111b 0%,transparent 58%),var(--bgimg) center/cover}.shot h2{margin-top:5px}.lessonbody{padding:18px 20px 20px}.caption{min-height:185px;display:flex;justify-content:center;flex-direction:column;gap:12px;padding:14px 0 20px}.caption .words{font:23px/1.37 var(--ser)}[lang=ja]{font-family:'Hiragino Sans','Noto Sans JP',sans-serif!important;letter-spacing:.025em}.caption .words[lang=ja]{line-height:1.84;font-size:19px}.caption p{font-size:15px}rt{color:#b7c6d4;font:500 .55em sans-serif}mark{background:#f3c36c22;color:var(--gold);border-bottom:1px solid var(--gold);border-radius:3px}.transport{display:flex;gap:8px}.transport button{padding:10px 12px}.time{height:4px;background:#ffffff20;border-radius:12px;overflow:hidden;margin:0 0 16px}.time div{height:100%;background:var(--gold);width:0}.mini{padding:6px;color:var(--muted);min-height:36px}.wordgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}.word{padding:12px;border:1px solid var(--line);border-radius:12px;display:block;text-align:left;background:#ffffff03;overflow-wrap:anywhere}.word span{display:block;font-size:18px;color:var(--iv)}.word small{color:var(--muted);font-size:13px}.word.active{border-color:#f0c576ad;background:#edc47712}.word.active span{color:var(--gold)}.learning{display:grid;gap:12px;margin-top:18px}.learning p{font-size:15px}.learning .btn,.learning .primary{width:100%}.deck{max-width:610px;margin:18px auto;text-align:center}.deck h2{font-size:clamp(30px,4vw,44px);margin:18px 0}.deck .example{padding:15px 0;border-top:1px solid var(--line);margin-top:20px;text-align:left}.deck .answer{min-height:43px;color:var(--green);font:24px var(--ser)}.center{text-align:center}.stack{display:grid;gap:10px}.answerBtn{font-weight:400;justify-content:flex-start;text-align:left}.titlebar{margin:12px 0 18px}.titlebar h1{font-size:30px}.titlebar .sub{min-height:30px}.start{display:flex;flex-wrap:wrap;gap:10px}.quiz{margin:14px 0}.quiz h3{font-size:25px;line-height:1.2}.quiz .chosen{background:#274b43;color:#acedd5}.quiz .miss{background:#423523;color:#f4cc7a}.bar{display:flex;justify-content:center;gap:5px;align-items:center;height:58px}.bar i{height:15px;width:3px;background:var(--gold);border-radius:6px}.bar i:nth-child(3n+1){height:37px}.bar i:nth-child(5n){height:26px}.playing i{animation:wave .65s infinite alternate}.playing i:nth-child(even){animation-delay:-.5s}@keyframes wave{to{transform:scaleY(.35)}}.tag{font-size:12px;letter-spacing:.5px;color:var(--muted)}.blank{padding:36px 22px;text-align:center}.blank p{margin:14px auto 22px;max-width:400px}.message{color:var(--gold);margin:6px 0}.full{width:100%}.hide{display:none!important}
+@media(max-width:850px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.study{grid-template-columns:1fr}.study .shot{height:215px}.wordgrid{grid-template-columns:repeat(4,minmax(0,1fr))}.hero:before{background-position:62% center}.brand{font-size:16px}nav{gap:9px}.caption{min-height:0}.noTablet{display:none}}
+@media(max-width:610px){.wrap,main{width:92%}header{gap:5px;min-height:65px}.brand{font-size:16px;line-height:1.05;max-width:120px;gap:4px}.brand svg{width:25px}.seg button{font-size:13px;padding:5px 11px;min-height:33px}.heading{margin:20px 0 14px}.eyebrow{font-size:10px;letter-spacing:1.9px}.hero{min-height:360px;align-items:flex-end}.hero:before{background:linear-gradient(0deg,#08121dfc 4%,#08121de0 31%,#08121d46 65%,#08121d00 80%),var(--bgimg) 68% center/cover}.hero .copy{padding:120px 18px 20px}.hero h2{font-size:46px}.hero p{font-size:14px;margin:10px 0 15px}.hero .series{font-size:20px}.hero .primary{min-height:44px}.hero.bookhero{min-height:280px}.hero.bookhero h2{font-size:36px}.bookhero:before{background-position:26% center}.section{margin:21px 0 13px}.section h2{font-size:23px}.tiles{gap:9px}.tile{padding:13px 12px;gap:7px}.tile h3{font-size:20px;line-height:1.12}.tile p{font-size:13px}.tile .tiny{padding-top:3px}.tile .between{margin-bottom:4px}.row{padding:12px;gap:12px}.row img{width:73px;height:64px}.row strong{font-size:16px}.row small{font-size:12px}.card{padding:16px}.wordgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.back{margin-top:5px}.titlebar{margin-top:4px}.titlebar h1{font-size:26px}.study .shot{height:176px;padding:17px}.shot h2{font-size:26px}.lessonbody{padding:12px 15px 15px}.caption .words{font-size:21px}.caption .words[lang=ja]{font-size:18px}.transport button{font-size:14px;padding:10px 12px}.transport{flex-wrap:wrap}.tiny{font-size:12px}.word{padding:8px 11px}.btn,.primary{padding:10px 14px;font-size:14px}.study{gap:12px}.deck h2{margin:19px 0}.eyebrow.long{letter-spacing:1px}.start{gap:7px}nav .sub svg{width:22px;height:22px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><div class="top"><header class="wrap" id="header"></header></div><main id="main"></main>
+<footer class="wrap between"><span>Language Threshold · Story preview</span><span>Saved on this device</span></footer>
+<audio id="voice" preload="metadata" playsinline></audio><script>
+const db=/*CONTENT*/,icons=/*ICONS*/;
+/*GENRES*/
+const $=s=>document.querySelector(s),main=$('#main'),voice=$('#voice'),icon=k=>icons[k],names={es:'Spanish',ja:'Japanese'}
+let lang='es',page,track,index=0,deck=0,scene=0,selected=null,mode='ready',line=0,last=-1,playing=false,session=0,end=0,timer,tries=0
+let mem={}
+try{mem=JSON.parse(localStorage.getItem('lt-kindled-demo-v1'))||{}}catch{}
+function persist(){try{localStorage.setItem('lt-kindled-demo-v1',JSON.stringify(mem))}catch{}}
+const records=()=>mem[lang]|| (mem[lang]={saved:[],done:[],known:[]})
+const root=()=> '#/'+lang+'/magic-and-fantasy'
+const book=()=>root()+'/kindled/jab-and-tonk/ch01'
+const sceneURL=i=>book()+'/s00'+(i+1)
+const genreURL=i=>root()+'/'+genres[i].slug
+const wordURL=i=>sceneURL(Math.floor(i/4))+'/word/'+i
+for(const [k,v] of Object.entries(db.art)){
+const bytes=Uint8Array.from(atob(v.split(',')[1]), c=>c.charCodeAt(0))
+db.art[k]=URL.createObjectURL(new Blob([bytes],{type:'image/png'}))
+}
+const image=n=>'style="--bgimg:url('+db.art[n]+')"'
+const go=(href,label,c='btn')=>'<a class="'+c+'" href="'+href+'">'+label+'</a>'
+const btn=(action,label,c='btn',title='')=>'<button type="button" class="'+c+'" onclick="'+action+'" '+(title?'aria-label="'+title+'" title="'+title+'"':'')+'>'+label+'</button>'
+const back=(href,label)=>go(href,icon('ArrowLeft')+label,'back')
+const header=()=>{
+$('#header').innerHTML=go(root(),'<svg viewBox="0 0 30 36" aria-hidden="true" fill="none" stroke="currentColor"><path d="M3 32V14a12 12 0 0 1 24 0v18H3Zm7 0V11l10-3v24M9 34l11-2"/><circle cx="17" cy="22" r=".8"/></svg>Language Threshold','brand')+'<nav>'+go(root()+'/saved',icon(records().saved.length?'BookmarkCheck':'Bookmark')+'<span class="noTablet">My words</span>'+records().saved.length,'sub')+'<div class="seg" aria-label="Study language">'+['es','ja'].map(k=>btn("setLang('"+k+"')",names[k],k===lang?'on':'')).join('')+'</div></nav>'
+}
+function setLang(k){if(k!==lang){if(deck>=0){mem[k]||={saved:[],done:[],known:[]};mem[k].position||={};mem[k].position[deck]=index}location.hash=location.hash?location.hash.replace('#/'+lang+'/','#/'+k+'/'):'#/'+k+'/magic-and-fantasy'}}
+const badge=(i)=>'<span class="medallion" style="--c:'+['#eac789','#87d5ba','#c6b5f9','#95c7ef'][i]+'">'+icon(genres[i].icon)+'</span>'
+function library(){
+main.innerHTML='<div class="heading"><div class="eyebrow">Story library</div><h1>Magic &amp; Fantasy</h1></div>'+
+'<section class="hero" '+image(42)+'><div class="copy"><div class="eyebrow">Featured book · Chapter 1</div><h2>Kindled</h2><div class="series">Jab and Tonk</div><p>Two brothers. Nineteen twists of bark. Will the medicine last all the way to Meridian?</p><div class="start">'+go(book(),icon('BookOpen')+'Open the book','primary')+go(sceneURL(0),icon('Headphones')+'Listen','btn')+'</div></div></section>'+
+'<div class="section between"><h2>Practice by theme</h2><span class="tiny">40 words</span></div><div class="tiles">'+genres.map((g,i)=>{
+let num=records().known.filter(x=>x.startsWith(i+'-')).length
+return go(genreURL(i),'<div class="between">'+badge(i)+icon('ChevronRight')+'</div><h3>'+g.title+'</h3><p>'+g.desc+'</p><span class="tiny">'+(num?num+' of 10 recalled':'10 words')+'</span>','tile')}).join('')+'</div>'
+}
+function chapter(){
+main.innerHTML=back(root(),'Magic & Fantasy')+'<section class="hero bookhero" '+image(26)+'><div class="copy"><div class="eyebrow">Kindled · Jab and Tonk</div><h2>Nine Days to Meridian</h2><p>Chapter 1 · Opening scenes</p>'+go(sceneURL(records().done.length===3?0:db.scenes.findIndex((_,i)=>!records().done.includes(i))),icon('Headphones')+(records().done.length===3?'Listen again':records().done.length?'Continue listening':'Start listening'),'primary')+'</div></section>'+
+'<div class="section between"><h2>Listen by scene</h2><span class="tiny">'+records().done.length+' of 3 complete</span></div><div class="list">'+db.scenes.map(([title],i)=>{
+const lines=track.lines.filter(l=>l.scene===i)
+return go(sceneURL(i),'<img src="'+db.art[i+1]+'" alt=""><div><span class="eyebrow">Scene 0'+(i+1)+'</span><strong>'+title+'</strong><small>'+Math.round(lines.at(-1).end-lines[0].start)+' sec · 4 focus words</small></div><span class="tail '+(records().done.includes(i)?'green':'gold')+'">'+icon(records().done.includes(i)?'CircleCheck':'Play')+'</span>','row')}).join('')+'</div><div class="section between"><h2>Words in context</h2><span class="tiny">'+names[lang]+'</span></div><div class="wordgrid">'+track.words.map(w=>go(wordURL(w.id),'<span>'+w.form+'</span><small>'+w.meaning+'</small>','word')).join('')+'</div>'
+}
+function browseDeck(){
+window.scrollTo(0,0)
+const g=genres[deck],example=examples[deck][index],item=g.items[index],word=item[lang==='ja'?2:1]
+main.innerHTML=back(root(),'Magic & Fantasy')+'<div class="deck"><div class="between">'+badge(deck)+'<span class="eyebrow">'+g.title+'</span><span class="tiny">'+(index+1)+' / 10</span></div><section class="card space"><div class="eyebrow">Recall the meaning</div><h2 lang="'+lang+'">'+word+'</h2>'+(lang==='ja'?'<p>'+item[3]+' · '+item[4]+'</p>':'')+'<div class="space" id="reveal">'+btn('reveal()', 'Show meaning','btn')+'</div><div class="example"><p class="tiny">Practice sentence</p><strong>'+example[lang==='ja'?1:0]+'</strong><p id="hint" hidden>'+example[2]+'</p></div></section>'+bridge()+'</div>'
+}
+function bridge(){
+const g=genres[deck],w=track.words[g.bridge]
+return '<div class="card" style="text-align:left"><div class="eyebrow">From Kindled · Chapter 1</div><p class="space">'+g.hint+'</p>'+go(wordURL(w.id),icon('Headphones')+'Hear “'+w.form+'” in the story','btn')+'</div>'
+}
+function reveal(){
+$('#hint').hidden=false;
+$('#reveal').innerHTML='<div class="answer">'+genres[deck].items[index][0]+'</div><div class="between">'+btn('rate(0)','Review again','btn fill')+btn('rate(1)',icon('Check')+'Got it','primary fill')+'</div>'
+}
+function rate(hit){
+let key=deck+'-'+index,rec=records();rec.known=rec.known.filter(x=>x!==key);if(hit)rec.known.push(key);rec.position||={};rec.position[deck]=(index+1)%10;persist()
+if(index<9){index++;browseDeck();return}
+let count=rec.known.filter(x=>x.startsWith(deck+'-')).length
+main.innerHTML=back(root(),'Magic & Fantasy')+'<div class="deck"><section class="card space"><div class="eyebrow">'+genres[deck].title+'</div><h2>'+count+' of 10 recalled</h2>'+btn('index=0;browseDeck()','Practice again','btn')+'</section>'+bridge()+'</div>'
+}
+function saved(){
+main.innerHTML=back(root(),'Magic & Fantasy')+'<div class="heading"><div class="eyebrow">'+names[lang]+' · Kindled</div><h1>My words</h1></div>'+(records().saved.length?'<div class="list">'+records().saved.map(i=>{
+const w=track.words[i],l=track.lines[w.line];return go(wordURL(i),'<div><strong>'+w.form+' · '+w.meaning+'</strong><small>'+l.text+'</small></div><span class="tail">'+icon('Headphones')+'</span>','row')}).join('')+'</div>':'<div class="blank card">'+icon('Bookmark')+'<h3>Keep the sentence with the word</h3><p>Save a word in any scene to return to its meaning and original recording here.</p>'+go(book(),'Find a word','primary')+'</div>')
+}
+function toggleWord(){
+const r=records()
+r.saved=r.saved.includes(selected)?r.saved.filter(i=>i!==selected):r.saved.concat(selected);persist();header();details()
+}
+const linesHere=()=>track.lines.map((l,i)=>l.scene===scene?i:-1).filter(k=>k>=0)
+function story(){
+const ids=linesHere()
+line=selected==null?ids[0]:track.words[selected].line
+main.innerHTML=back(book(),'Kindled · Chapter 1')+'<div class="study space"><section class="scene"><div class="shot" '+image(scene+1)+'><div class="eyebrow">Scene 0'+(scene+1)+' / 03</div><h2>'+db.scenes[scene][0]+'</h2></div><div class="lessonbody"><div class="between"><span class="eyebrow long" id="label"></span><span class="tiny" id="counter"></span></div><div id="caption" class="caption"></div><div class="time"><div id="progress"></div></div><div id="controls" class="transport"></div><p class="message" id="error" role="status"></p></div></section><aside id="aside" class="card"></aside></div><div class="between">'+(scene===0?go(book(),'All scenes','sub'):go(sceneURL(scene-1),icon('ArrowLeft')+'Previous','sub'))+go(scene===2?book():sceneURL(scene+1), (scene===2?'Chapter overview':'Next scene')+icon('ArrowRight'),'sub')+'</div>'
+showLine();details()
+}
+function textOf(l){
+let raw=l.raw
+if(selected!=null&&l.text.includes(track.words[selected].form)){
+const f=track.words[selected].form
+let pos=l.text.indexOf(f),offset=0
+return raw.split(/(\{[^}]+\})/g).map(bit=>{
+const match=bit.match(/^\{([^|]+)\|([^}]+)\}$/),base=match?match[1]:bit
+let contents=Array.from(base).map(c=>{let hit=offset>=pos&&offset<pos+f.length;offset++;return hit?'<mark>'+c+'</mark>':c}).join('')
+return match?'<ruby>'+contents+'<rt>'+match[2]+'</rt></ruby>':contents
+}).join('')
+}
+return raw.replace(/\{([^|]+)\|([^}]+)\}/g,'<ruby>$1<rt>$2</rt></ruby>')
+}
+function details(){
+if(mode==='blind'||mode==='quiz'){
+$('#aside').innerHTML=mode==='blind'?'<div class="eyebrow">Listening challenge</div><h3 class="space">What do you hear?</h3><p>The same voice, at the same speed. Listen for one detail you missed the first time.</p>':'<div class="eyebrow">Listening check</div><div class="quiz stack"><h3>'+db.scenes[scene][1]+'</h3>'+db.scenes[scene][2].map((s,i)=>btn('answer('+i+')',s,'btn answerBtn')).join('')+'</div><div class="stack" role="status" id="feedback"></div>'
+return}
+let w=selected==null?null:track.words[selected],saved=w&&records().saved.includes(selected)
+$('#aside').innerHTML='<div class="between"><h3>In this scene</h3>'+icon('AudioLines')+'</div><p class="tiny" style="margin-top:6px">Tap a word to hear its sentence.</p><div class="wordgrid">'+track.words.filter(x=>Math.floor(x.id/4)===scene).map(x=>btn('choose('+x.id+')','<span>'+x.form+'</span><small>'+x.meaning+'</small>','word'+(selected===x.id?' active':''))).join('')+'</div>'+(w?'<div class="learning"><div class="between"><strong>'+w.lemma+(w.form!==w.lemma?' → '+w.form:'')+'</strong>'+btn('toggleWord()',icon(saved?'BookmarkCheck':'Bookmark')+(saved?'Saved':'Save'),saved?'mini saved':'mini gold')+'</div>'+(lang==='ja'?'<div class="tiny">'+w.lemma+' · '+w.reading+'<br>'+w.form+' · '+w.rom+'</div>':'')+'<p>'+w.note+'</p></div>':'<div class="bottom"><div class="eyebrow">Listen twice</div><p style="margin-top:8px">Follow the words first. The scene will play again without subtitles, then you’ll answer one question.</p></div>')
+}
+function answer(i){
+const choices=document.querySelectorAll('.answerBtn'),correct=i===db.scenes[scene][3]
+choices[i].classList.add(correct?'chosen':'miss')
+if(!correct){$('#feedback').innerHTML='<span class="gold">Listen again for the clue, or try another answer.</span>'+btn("playMode('blind')",icon('RotateCcw')+'Listen again','btn');return}
+choices.forEach(b=>b.disabled=true)
+if(!records().done.includes(scene)){records().done.push(scene);persist()}
+$('#feedback').innerHTML='<strong class="green">That’s right. Scene complete.</strong>'+btn('choose('+[2,5,11][scene]+')',icon('Volume2')+'Hear the evidence','btn')+go(scene===2?book():sceneURL(scene+1),scene===2?'Finish chapter preview':'Next scene','primary')
+}
+function choose(i){stop();selected=i;line=track.words[i].line;playMode('line');if(window.innerWidth<851&&$('.lessonbody').getBoundingClientRect().top<0)$('.lessonbody').scrollIntoView({block:'start'})}
+function showLine(){
+const l=track.lines[line],isBlind=mode==='blind'||mode==='quiz',ids=linesHere()
+$('#counter').textContent=isBlind?'':(ids.indexOf(line)+1)+' / '+ids.length
+$('#label').textContent=({ready:'Original narration',scene:'First listen · With captions',line:'In the narrator’s voice',blind:'Second listen · No subtitles',quiz:'Listening complete',sent:'Sentence replay'})[mode]
+$('#caption').innerHTML=isBlind?'<div class="center"><div class="bar '+(playing?'playing':'')+'">'+('<i></i>'.repeat(25))+'</div><span class="tiny">'+(mode==='quiz'?'Choose your answer':playing?'Listening…':'Paused')+'</span></div>':'<div class="words" lang="'+lang+'">'+textOf(l)+'</div><p>'+l.en+'</p>'
+let controls=''
+if(playing||mode==='blind'||mode==='scene'||mode==='line'){
+controls=btn('pauseResume()',icon(playing?'Pause':'Play')+(playing?'Pause':'Resume'),'primary fill')+btn('resetScene()',icon('RotateCcw')+'Start over','btn')
+}else if(mode==='quiz'){
+controls=btn("playMode('blind')", icon('Ear')+'Try again','btn fill')+btn('resetScene()',icon('Captions')+'Review','btn fill')
+}else{
+controls=btn("playMode('scene')",icon('Play')+'Play scene','primary fill')+btn("playMode('line')",icon('Volume2')+'Sentence','btn')+btn("playMode('blind')",icon('CaptionsOff'),'btn','Listen without subtitles')
+}
+$('#controls').innerHTML=controls
+}
+function stop(){session++;voice.pause();clearInterval(timer);playing=false;voice.onended=null}
+function resetScene(){stop();mode='ready';selected=null;story()}
+function playMode(kind){
+stop();mode=kind;const ids=linesHere()
+if(kind!=='line'){selected=null;line=ids[0]}
+let start=track.lines[line].start
+end=track.lines[kind==='line'?line:ids.at(-1)].end
+$('#progress').style.width='0%';$('#error').textContent=''
+const turn=session
+voice.currentTime=start;playing=true;showLine();details()
+function tick(){
+ if(turn!==session||!playing)return
+ let t=voice.currentTime
+ $('#progress').style.width=Math.max(0,Math.min(100,100*(t-start)/(end-start)))+'%'
+ if(t>=end-.025||voice.ended){
+ stop()
+ if(kind==='scene'){playMode('blind');return}
+ mode=kind==='line'?'sent':'quiz';showLine();details()
+ if(mode==='quiz'&&window.innerWidth<851)$('#aside').scrollIntoView({block:'nearest'})
+ return
+ }
+ if(kind==='scene'&&line<ids.at(-1)&&t>=track.lines[line].end){line++;showLine()}
+}
+timer=setInterval(tick,35);voice.onended=tick
+voice.play().catch(()=>{if(session===turn&&playing)audioError()})
+}
+function audioError(){stop();mode='ready';showLine();details();$('#error').textContent='Playback paused. Tap Play scene to retry.'}
+function pauseResume(){if(playing){playing=false;voice.pause()}else{playing=true;let turn=session;voice.play().catch(()=>{if(session===turn&&playing)audioError()})}showLine()}
+function render(){
+stop();mode='ready';selected=null;index=0
+const route=location.hash.slice(2).split('/')
+lang=route[0]==='ja'?'ja':'es';track=db.tracks[lang]
+if(voice.dataset.lang!==lang){voice.src=track.audio;voice.dataset.lang=lang}
+header();main.className='inner'
+const kind=route[2];deck=genres.findIndex(g=>g.slug===kind)
+if(kind==='saved')saved()
+else if(deck>=0){index=records().position?.[deck]||0;browseDeck()}
+else if(kind==='kindled'){
+ if(/^s00[1-3]$/.test(route[5])){
+  scene=Number(route[5].slice(-1))-1
+  const i=Number(route[7])
+  if(route[6]==='word'&&Number.isInteger(i)&&Math.floor(i/4)===scene)selected=i
+  story()
+ }else chapter()
+}else{main.className='';library()}
+window.scrollTo(0,0)
+}
+window.onhashchange=render;render()
+</script></body></html>

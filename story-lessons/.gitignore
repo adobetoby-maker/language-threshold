@@ -1,0 +1,17 @@
+/studio/editorial.json
+/studio/genres.js
+/studio/icons.json
+/studio/scene-map.json
+/studio/*-print.html
+__pycache__/
+*.png
+*.jpg
+*.mp3
+*.wav
+*.apkg
+*.pdf
+*.csv
+/Downloads/*.json
+/Downloads/*-local.js
+/Downloads/*.html
+/Kindled.html
