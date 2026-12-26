@@ -2,5 +2,14 @@
   "studio/editorial.json": "2f249243c7d9beb1e53cee893c6c83134024571efdab538a98750463eafcdc5a",
   "studio/genres.js": "7d46b248014ca402f84af26f50dd411716fe6b9acb735bc21f5a19cbb6a2ac92",
   "studio/icons.json": "6215cb984049aeb85d456c39a3aea1a45bb299e32729ab1c74af4c9caf438ac1",
-  "studio/scene-map.json": "faf09d691d9107f0319c519aa9afaa2ac76b62a5b45ea307d991f61550c729f3"
+  "studio/scene-map.json": "faf09d691d9107f0319c519aa9afaa2ac76b62a5b45ea307d991f61550c729f3",
+  "Funnel/inputs/ja/part-3.json": "86a791565165dd4abc79126c7359bd1ebb5c1331ee22df22b0f12444ba1396b9",
+  "Funnel/inputs/ja/part-2.json": "1dd9c87af315c23d06f772e4d123cc631d72a313e8ba84b6a24660fc6bc902af",
+  "Funnel/inputs/ja/chapter.json": "f9fc730cf497236c1d6334e7badac80504cd5fea63053c2e2bf0f9e2b8ebf160",
+  "Funnel/inputs/ja/part-4.json": "cd2c4a85ff719a2c29372b8b8bbe40db1b9a86c7d48a879ca4f454c498591c75",
+  "Funnel/inputs/ja/part-1.json": "307af93717e6faa885a2a7c969878f1fa852665a6bd650bc742e10c0b3e5d205",
+  "Funnel/inputs/es/part-3.json": "2c0f87cac17b316c2dc51e4aab4d6ba13175a104bd142ad17f2c671e19cfd2a8",
+  "Funnel/inputs/es/part-2.json": "0a1ec28f1d05f3c38234343d2f3a9757bb185e9b9e13ae0643ef073a5816f460",
+  "Funnel/inputs/es/chapter.json": "c97c4eedb4b1ab5ceb2f1b546dd4ff4a99c08ba01703c19fc3065bf0f9e81176",
+  "Funnel/inputs/es/part-1.json": "4f6680790cf31e8cdb5ad78d4d828904b40181ee926f6b9071645519d110a27c"
 }

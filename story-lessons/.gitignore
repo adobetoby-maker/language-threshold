@@ -15,3 +15,10 @@ __pycache__/
 /Downloads/*-local.js
 /Downloads/*.html
 /Kindled.html
+/Funnel/inputs/
+/Funnel/site/chapters/*.js
+!/Funnel/site/chapters/story.js
+/Funnel/site/index.html
+/Funnel/site/learn-*/
+/Funnel/studio/*.json
+/Funnel/studio/*.html

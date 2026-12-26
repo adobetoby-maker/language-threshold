@@ -16,3 +16,19 @@ node studio/test_downloads.cjs
 ```
 
 Open Kindled.html or either language page in Downloads. Each language keeps its own sentence boundaries and local progress.
+
+## Chapter One preview
+
+The bilingual web edition includes flashcards, a synchronized reading, listening challenges, a searchable word list and Anki, CSV and printable downloads. Restore the inputs as above, export FILM, and run the following from this directory. The site can be served from Funnel/site with a static server that supports byte-range requests. Use HTTPS or localhost for offline practice.
+
+```sh
+cd Funnel
+mkdir -p site/chapters/art site/chapters/audio site/chapters/files
+zsh studio/media.sh
+python3 studio/prepare.py
+node studio/build.cjs
+for d in site/learn-*; do cp studio/sw.js "$d/"; done
+python3 studio/verify.py
+```
+
+Use Node with React, react-dom, lucide-react and Playwright available. The tests accept the preview origin in BASE. Deploy only the generated site folder as a protected preview.
