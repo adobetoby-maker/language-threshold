@@ -13,7 +13,8 @@ export default defineConfig({
       manifest: false, // we use our own /public/manifest.json
       workbox: {
         // Blog HTML and its 404 statuses come from the server, not the SPA fallback.
-        navigateFallbackDenylist: [/^\/university(?:\/|$)/, /^\/free-downloads(?:\/|$)/, /^\/blog(?:\/|$)/, /^\/api\//],
+        // /privacy is a server redirect to the policy on the app domain (vercel.json).
+        navigateFallbackDenylist: [/^\/privacy(?:\/|$)/, /^\/university(?:\/|$)/, /^\/free-downloads(?:\/|$)/, /^\/blog(?:\/|$)/, /^\/api\//],
         globPatterns: ['**/*.{js,css,html,ico,png,svg,woff2}'],
         globIgnores: ['word-cache.json'],
         runtimeCaching: [

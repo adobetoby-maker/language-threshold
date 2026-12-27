@@ -6,6 +6,16 @@
       "permanent": true
     },
     {
+      "source": "/privacy",
+      "destination": "https://app.languagethreshold.com/privacy",
+      "permanent": false
+    },
+    {
+      "source": "/privacy/",
+      "destination": "https://app.languagethreshold.com/privacy",
+      "permanent": false
+    },
+    {
       "source": "/:l([a-z0-9])",
       "destination": "/?utm_source=heycatch&utm_campaign=:l",
       "statusCode": 302
