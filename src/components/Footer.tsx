@@ -33,6 +33,9 @@ export default function Footer() {
             <Link to="/founder" className="transition-opacity hover:opacity-80" style={{ color: '#A89F94' }}>
               Founder
             </Link>
+            <Link to="/support" className="transition-opacity hover:opacity-80" style={{ color: '#A89F94' }}>
+              Support &amp; FAQs
+            </Link>
             <a href={APP_URL} target="_blank" rel="noopener noreferrer" className="transition-opacity hover:opacity-80" style={{ ...sansFont, color: '#C9A84C', fontWeight: 600 }}>
               Start Learning →
             </a>

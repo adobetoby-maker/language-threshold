@@ -146,6 +146,15 @@ export default function Nav() {
           >
             Founder
           </Link>
+          <Link
+            to="/support"
+            className="hidden xl:block text-[16px] font-semibold tracking-normal transition-colors"
+            style={{ color: pathname === '/support' ? GOLD : '#E8ECF2' }}
+            onMouseEnter={e => { (e.currentTarget as HTMLElement).style.color = '#FFFFFF' }}
+            onMouseLeave={e => { (e.currentTarget as HTMLElement).style.color = pathname === '/support' ? GOLD : '#E8ECF2' }}
+          >
+            Support
+          </Link>
           <a
             href={pathname === '/' ? '#first-free-lesson' : APP_URL}
             onClick={() => setMenuOpen(false)}
@@ -205,6 +214,13 @@ export default function Nav() {
             style={{ color: '#E8ECF2' }}
           >
             Founder
+          </Link>
+          <Link
+            to="/support"
+            className="flex items-center gap-2 rounded-xl border border-white/[0.06] bg-white/[0.03] px-4 py-3 text-[16px] font-semibold tracking-normal transition-colors"
+            style={{ color: '#E8ECF2' }}
+          >
+            Support &amp; FAQs
           </Link>
           <Link
             to="/missionary-portal"
