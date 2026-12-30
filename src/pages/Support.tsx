@@ -6,6 +6,25 @@ import { androidGuide, iosGuide, type InstallGuide } from '../data/installGuide'
 const SUPPORT_EMAIL = 'support@languagethreshold.com'
 const MEDIA = '/help/install'
 
+const NATIVE_MEDIA = '/help/spanish-native'
+
+const SPANISH_NATIVE_VIDEOS: { id: 'es' | 'en'; label: string }[] = [
+  { id: 'es', label: 'Video en español (iPhone, 80 segundos)' },
+  { id: 'en', label: 'Same video with English captions' },
+]
+
+const SPANISH_NATIVE_STEPS = [
+  'Abre Lang Threshold en tu teléfono.',
+  'Toca el menú (tres puntos, arriba a la derecha).',
+  'Toca Language and account (idioma y cuenta).',
+  'NATIVE es tu idioma. Tócalo y elige Spanish (español).',
+  'LEARNING es el idioma que quieres aprender. Tócalo y elige English (inglés).',
+  'Revisa que diga Learning: English y Native: Spanish. Toca la X para cerrar.',
+  'Toca el nombre del curso, arriba, y desliza hacia abajo para buscar tu curso.',
+  'Toca un nivel disponible, por ejemplo Core, y luego la lección 01.',
+  'Verás las palabras en inglés con el español al lado. Toca Recall it para practicar.',
+]
+
 type Platform = 'ios' | 'android'
 
 const PLATFORMS: { id: Platform; label: string; browser: string; guide: InstallGuide }[] = [
@@ -167,6 +186,14 @@ export default function Support() {
             Three things to do: add Language Threshold to your home screen, sign in with your work email, and open
             lesson 01. Pick your phone below and follow along.
           </p>
+          <a
+            href="#espanol"
+            lang="es"
+            className="mt-6 inline-flex min-h-12 items-center rounded-xl px-5 text-base font-semibold"
+            style={{ ...sansFont, border: '1px solid rgba(201,168,76,0.5)', color: '#C9A84C' }}
+          >
+            ¿Hablas español? Aprende inglés →
+          </a>
         </div>
       </section>
 
@@ -192,6 +219,45 @@ export default function Support() {
             ))}
           </div>
           <Guide key={active.id} platform={active.id} browser={active.browser} guide={active.guide} />
+        </div>
+      </section>
+
+      <section id="espanol" lang="es" className="scroll-mt-24 px-6 pb-20">
+        <div className="mx-auto max-w-5xl">
+          <h2 className="mb-4 text-3xl font-bold md:text-4xl" style={{ ...displayFont, color: '#F7F3EC' }}>
+            ¿Hablas español y quieres aprender inglés?
+          </h2>
+          <p className="mb-10 max-w-2xl text-lg leading-relaxed" style={{ ...sansFont, color: '#D9D4CC' }}>
+            Pon el español como tu idioma y el inglés como el idioma que quieres aprender. Toma un minuto. El círculo
+            dorado te muestra dónde tocar.{' '}
+            <span lang="en" style={{ color: '#A89F94' }}>
+              Spanish speakers learning English: set Spanish as your own language in one minute.
+            </span>
+          </p>
+          <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-[repeat(2,minmax(0,300px))]">
+            {SPANISH_NATIVE_VIDEOS.map((v) => (
+              <figure key={v.id} className="m-0">
+                <video
+                  controls
+                  playsInline
+                  preload="none"
+                  poster={`${NATIVE_MEDIA}/ios-${v.id}-poster.jpg`}
+                  className="w-full max-w-[300px] rounded-2xl"
+                  style={{ border: '1px solid rgba(201,168,76,0.35)', aspectRatio: '9 / 16', backgroundColor: '#090E18' }}
+                >
+                  <source src={`${NATIVE_MEDIA}/ios-spanish-native-${v.id}.mp4`} type="video/mp4" />
+                </video>
+                <figcaption className="mt-3 text-base font-semibold" lang={v.id} style={{ ...sansFont, color: '#F7F3EC' }}>
+                  {v.label}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+          <ol className="mt-10 max-w-2xl space-y-2 pl-6 text-lg leading-relaxed" style={{ ...sansFont, color: '#D9D4CC' }}>
+            {SPANISH_NATIVE_STEPS.map((s) => (
+              <li key={s}>{s}</li>
+            ))}
+          </ol>
         </div>
       </section>
 
