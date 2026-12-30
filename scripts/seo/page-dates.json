@@ -1,218 +1,222 @@
 {
   "/": {
-    "sha256": "2839daf264ee830cbdb5c3d9b1750274d9fa29b1997e1823871e99fbc9bfd809",
-    "lastmod": "2026-12-13T14:44:23-07:00"
+    "sha256": "98fcc6c120444c5dfeb0a0723c6e84cbfd20759a99d28483f91dd191456137e5",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/why-learn-with-us": {
-    "sha256": "0e9f188a262da27a1c60a570e5f93a2dbafeffe509723760755b4ca2e1b4db57",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "55a33adab1c749a5decac9d2ff360261eefafb17068868dce1d86074116d6988",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/about": {
-    "sha256": "882e82388f9e32faa89826f031d20b84f6a0c2568090be03e754b996c760beaa",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "f4d68c6826519b829534606f2d0245ce6c8669f3a13522d4b01c5fd1733e5f4f",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/founder": {
-    "sha256": "42ab944ad5edb83f0bec7e0da3081292b84b1cef8e7a813502bb8c093a1e8a6e",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "6097a501e915bba0968141a6d67a966aacfc127bb5311655c65da672df0c2eaa",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/contractor-spanish": {
-    "sha256": "5367efcc0c4b91e7cd5c4aac471cb7661b6e72972a60838346557943a432e9b0",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "6bdc7a9a580bf31baa6d40c7a7923919a4d31f408d38d240fa3e643842aaa905",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/climbing-spanish": {
-    "sha256": "64c1ac2c576ae374ee240f00185c139f1a5ad454093cf2606447248e13fb6a14",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "8a8eebc0bc273aaecd9c036bf174b3da784884be3be3b6cabaad582c24ccf3a7",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/medical-spanish": {
-    "sha256": "0e15a0739902f1c489e3eee363b260447d2cfa8cc559ab1c39b51772f8d51811",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "23c83b263fa46e12db4f45fdde072a05b915cf1789c8a45fa1d71c43868ce2c8",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/missionary-spanish": {
-    "sha256": "0641194b2ef519e2a21e214a4c792573578c2228b08ed97e5efdaa1e38fbe18f",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "983331c65f210e23e9e0e3a09aeebf3cb2b80523e86940cb9125aaef4c10cc25",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/missionary-portal": {
-    "sha256": "ea74fd97b218c465865ff9bf198dcf123e2bc17012151b53a2073487fb649145",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "1dba3871592e8aec33ddb002f835a80cbd810cf2c01d2b709db2e41b47b6696b",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/medical-portuguese": {
-    "sha256": "f4c4ec95f1447cb0923368376a4a058b68dd692d3308cccd36af0022bc6e5828",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "2134264bf746b1c463d64c17016b3471b4481f78ba93d6711ba1679944c6ca4f",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/medical-french": {
-    "sha256": "6c4cfcf6892345b697c90fca55e17bdbd5de82e6c3d538b7495d785856850dc5",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "42e7d5cfa9d843fccd93850fb5efcf9d462fce845cc088940b52e9f71ecd2a93",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/medical-german": {
-    "sha256": "b8f24dd89d2222e143e5be7399a6efb55b545cde8e2ddb66d73b3d1dbff71816",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "b0d45df66a128ad7753600d6c33e95debc13e2273d4c2cf712c46830b4669f1a",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/medical-italian": {
-    "sha256": "e3ca7affc32262d3bc6210b81fe8cf18375386e0c6f7acbbc9556948bf715a37",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "7f2609d55fb8d57b7e30e5433f8d58e8d82aab7f879594bdd76ccd61e7bbe57f",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/medical-japanese": {
-    "sha256": "2439472b6653cc87647fc7aae5819f70e6081c70d2c3d8ae55b6527bee11c004",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "97b8cafe2a8b4cd76e343bffc649d9d19a4f43b8d3a9d1d4712a88512a63694c",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/medical-korean": {
-    "sha256": "03083505d9476a953c3b95e28d91793d668dc4272ead29ec5ef82dbcb0c911d2",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "8ca0f9f244b34213cf8e9bc96e0d7e0500219b4b838fac934f3f69c558b37a9c",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/contractor-portuguese": {
-    "sha256": "fa3d6163da49544fd3c8207105fd0b4709688e2fb5de259c902b299bac03266f",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "33eebc3f6e3d76e7f8704e62410fbd59aa298b8ae1b393223d8916cb3d171330",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/climbing-portuguese": {
-    "sha256": "fc6fe4108dc691a4034cf6fc150afe02966bb1e6e91adc916a7953187aa29c32",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "c86a6a5e4d5b756aa564ecf15168862ad2ae3a6e77cda62364c31bb8caff82e7",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/missionary-portuguese": {
-    "sha256": "6673bd1d41be9169ac6b6d79404ba757ad3336ebb9d2008f664c34fb1b764b0b",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "0a8377472dd5817dbe95678e0c77f332b33492fbdad2a531fb61ba0ba67cce33",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/contractor-french": {
-    "sha256": "7c0d468c4fb7293ab364a9835dbfab84cd71ec2ec69a2d78181140bab6599311",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "3198844b1ada644456e57a539ad08471e7bcfd58e5e809965f6cb694465efda9",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/contractor-german": {
-    "sha256": "14f97940dcfb8575a104aaa9b5b1b87d3b366f9f9985d8c4bf16664291dfe499",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "28af95873f65cad8d0b021b2b3e0f136cce4ad9de5cebd13e5f168346a78eb9d",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/contractor-italian": {
-    "sha256": "17869851deb816401177aecfa290dbe27b27a118f8c805d60ec6b4c48c3f0d07",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "39cc33aab6a11c959bfdb61c9423f510080faf017e1e6859f9b81f6985f62df1",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/contractor-japanese": {
-    "sha256": "8e48182f28d6db49fa939a4372726c4f98ab1a47962c34584f30581160d7eaf6",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "93c95c3d34f362fc6e466f89bcec995ee12c4e0da8bb2fe0678d2bbc5d30f9cb",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/contractor-korean": {
-    "sha256": "146ec326f459dd3970c892d30111b214ff117d4555f05b549e82e223676c970d",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "86098bf0bc5592fdbc05ee7d7051ea3945b30143738d38390e3bf12568d8fdfc",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/missionary-french": {
-    "sha256": "c4495660e5f6d6bfdb6ed4ed2ce1c6afc19f13bbe7646a17f4b2258b1cc36653",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "829ad24afad4afb405c2541c39301ccf2c21d8250671591489de733cb25bf5ba",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/missionary-german": {
-    "sha256": "fd582c721cd740a00c3a6076e0577f2f985039e1e567c0bb34f6458b1620a02f",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "14fca701a6116c89d85fdcd093d47952b5f79da29c230b4106a0f120aa984238",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/missionary-italian": {
-    "sha256": "70a4ad1c6bf2086e7560796ba615340ec3a341cfcf96adaccadb9250f9e90ace",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "8933678de603d5f1b3b675aba20227169dcaf02027bab83c2bb55259266a7ca0",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/missionary-japanese": {
-    "sha256": "ab3b4ac5766cde0f0e03ce69f390f05d85f17acf3d4a511e8a92d62d90995a82",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "cdc0ab007837344306433b53e4a8bacca8b22a946fee21bd5605e866dd5b8eed",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/missionary-korean": {
-    "sha256": "5c8d0a76e2a8338378aa47cb8733e60d35c073cc0682fa4f1e0d9f94d8dd6550",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "ad865dca1e8ee7739cf313657a5fa7ab6717e8aef809eab8f824c6759a7959b0",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/climbing-french": {
-    "sha256": "d834c759a4bc0c1fa5ead5b7bc699697e25e0c2724e27801123eba2a238f6a47",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "7c11c94a82e098c29cea6d7aac049a96e9721009885f1c6caf148887f371b48f",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/climbing-german": {
-    "sha256": "b06d83f24b1e4206ed42849511a49aa59ecfcfe2d1cf0aed6f9487c73c3743af",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "ce22954a8b6aeb4391be94ccc1922b2ce85aa8acc0fb0d39c7559f00ef3702b0",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/climbing-italian": {
-    "sha256": "bc1a57e20ff748a7b7665be7fcdf2921ffe0cbd89b29db8222b9d1b0c7cf0eaa",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "ea4c5caef16236ed2ab833c8dd19931ec7e5bb3057425c651461a52a04754723",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/climbing-japanese": {
-    "sha256": "9050d7ded0c5e8e9eac96153bd018de6b1b03869e7cd42b68674fce613c658f7",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "7becfccee560ce59654b6d02c3f5142f24ecc6c7c1c748f4e9436fb5233ca5c8",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/climbing-korean": {
-    "sha256": "06e218d513e288c0f6109a5bd62ca1e8ed2882a99c4ec3e0439794e7cf9edabd",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "d9141c037e3d9c56aa835c5a78f55753b922f3be78f51ae2bcc296f22be68f43",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/medical-pashto": {
-    "sha256": "92996b2b52bf3b91785d64d0979c4a4233648fd89491b2d3e641e52fe3b00cc5",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "071600d3f672767f9097b4e12aa65ae9d3abdd5c2accceaa6ceb1926db66699d",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/contractor-pashto": {
-    "sha256": "caa2ad0f5dd6db63ddf458d50fd28252a7ff04486bb80fc85d5165bcded542ab",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "bfaebd6acdf00ce212657d1b11320cef337ded4f41a68e2a827133dae35819cf",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/climbing-pashto": {
-    "sha256": "523e50611cb13b7157e04939e858d7633646529124b51ff01241348ce4cf3ca0",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "aab969956014cb75bed38a34f84f96bf88ba83df8f2d212b357afb9bba8981a5",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/missionary-pashto": {
-    "sha256": "b311f876d5d922e52d9dc66ba17db9a511bc724570c9bce2d61061387757e796",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "f4635b66622f7877d2be7197175e89a239720bb440a35ce33ea85cc1031edd19",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/medical-terminology": {
-    "sha256": "e84ffba7ba69a02853eb33f96366a81db299ca65d68b467d62e6971ceeae1f59",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "8f0d252609246202754b11ffd9c4d54b1859d7d227216d368576c73c574949bf",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/module/fishing": {
-    "sha256": "ef7e0d68df50d4669b175efbfbdd018dee7b35f73fd22cebf4871f312c675bcd",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "7790408b26a4d61af43543eb483dd3d2ba700763e3d79bc4aca77f9179171808",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/module/steps": {
-    "sha256": "ef7e0d68df50d4669b175efbfbdd018dee7b35f73fd22cebf4871f312c675bcd",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "7790408b26a4d61af43543eb483dd3d2ba700763e3d79bc4aca77f9179171808",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/module/medical": {
-    "sha256": "ef7e0d68df50d4669b175efbfbdd018dee7b35f73fd22cebf4871f312c675bcd",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "7790408b26a4d61af43543eb483dd3d2ba700763e3d79bc4aca77f9179171808",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/module/construction": {
-    "sha256": "ef7e0d68df50d4669b175efbfbdd018dee7b35f73fd22cebf4871f312c675bcd",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "7790408b26a4d61af43543eb483dd3d2ba700763e3d79bc4aca77f9179171808",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/module/missionary": {
-    "sha256": "ef7e0d68df50d4669b175efbfbdd018dee7b35f73fd22cebf4871f312c675bcd",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "7790408b26a4d61af43543eb483dd3d2ba700763e3d79bc4aca77f9179171808",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/module/sports": {
-    "sha256": "ef7e0d68df50d4669b175efbfbdd018dee7b35f73fd22cebf4871f312c675bcd",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "7790408b26a4d61af43543eb483dd3d2ba700763e3d79bc4aca77f9179171808",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/module/agriculture": {
-    "sha256": "ef7e0d68df50d4669b175efbfbdd018dee7b35f73fd22cebf4871f312c675bcd",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "7790408b26a4d61af43543eb483dd3d2ba700763e3d79bc4aca77f9179171808",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/module/education": {
-    "sha256": "ef7e0d68df50d4669b175efbfbdd018dee7b35f73fd22cebf4871f312c675bcd",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "7790408b26a4d61af43543eb483dd3d2ba700763e3d79bc4aca77f9179171808",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/module/hospitality": {
-    "sha256": "ef7e0d68df50d4669b175efbfbdd018dee7b35f73fd22cebf4871f312c675bcd",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "7790408b26a4d61af43543eb483dd3d2ba700763e3d79bc4aca77f9179171808",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/module/climbing": {
-    "sha256": "ef7e0d68df50d4669b175efbfbdd018dee7b35f73fd22cebf4871f312c675bcd",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "7790408b26a4d61af43543eb483dd3d2ba700763e3d79bc4aca77f9179171808",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/module/hunting": {
-    "sha256": "ef7e0d68df50d4669b175efbfbdd018dee7b35f73fd22cebf4871f312c675bcd",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "7790408b26a4d61af43543eb483dd3d2ba700763e3d79bc4aca77f9179171808",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/module/business": {
-    "sha256": "ef7e0d68df50d4669b175efbfbdd018dee7b35f73fd22cebf4871f312c675bcd",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "7790408b26a4d61af43543eb483dd3d2ba700763e3d79bc4aca77f9179171808",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/module/kids": {
-    "sha256": "ef7e0d68df50d4669b175efbfbdd018dee7b35f73fd22cebf4871f312c675bcd",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "7790408b26a4d61af43543eb483dd3d2ba700763e3d79bc4aca77f9179171808",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/app-walkthrough/": {
-    "sha256": "a145bd22275493e62e0fec6863bb52f81c05d73ff36c2d902e7c2834432f940d",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "877f9b2a1d09938e4bc229c66bf8d7be994bad5d6c1c38fdc992d7abbee53c67",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/free-downloads/": {
-    "sha256": "25c22618956da06bb0e58f2a447df5f7ba6cb96540f9cae3f7c02513b6ce6aca",
-    "lastmod": "2026-12-06T21:37:40-07:00"
+    "sha256": "4e239efcb5e07a2b46144686153bacc6deda0f67c17b2d55c3ceb5f72aeb86d8",
+    "lastmod": "2026-12-28T10:27:44-07:00"
   },
   "/university/": {
-    "sha256": "4d2daa2d338ede029d34bae615b3abbd8e3b25a5fac107c82f183610a98312b9",
-    "lastmod": "2026-12-13T14:44:23-07:00"
+    "sha256": "b8a2f2cb19815b49058c6769013d97938546848c52ecfb811810305eec45613b",
+    "lastmod": "2026-12-28T10:27:44-07:00"
+  },
+  "/support": {
+    "sha256": "8a8919195154f90419f1d2bb5c10fb1483c6fda37ba0e603d8f44a464b21f657",
+    "lastmod": "2026-12-30T11:33:23-07:00"
   }
 }
