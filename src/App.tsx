@@ -15,6 +15,7 @@ const Home = lazy(() => import('./pages/Home'))
 const WhyLearn = lazy(() => import('./pages/WhyLearn'))
 const About = lazy(() => import('./pages/About'))
 const Founder = lazy(() => import('./pages/Founder'))
+const Support = lazy(() => import('./pages/Support'))
 const ContractorSpanish = lazy(() => import('./pages/ContractorSpanish'))
 const ClimbingSpanish = lazy(() => import('./pages/ClimbingSpanish'))
 const MedicalSpanish = lazy(() => import('./pages/MedicalSpanish'))
@@ -106,6 +107,10 @@ function AppShell() {
             <Route path="/why-learn-with-us" element={<ErrorBoundary><WhyLearn /></ErrorBoundary>} />
             <Route path="/about" element={<ErrorBoundary><About /></ErrorBoundary>} />
             <Route path="/founder" element={<ErrorBoundary><Founder /></ErrorBoundary>} />
+            <Route path="/support" element={<ErrorBoundary><Support /></ErrorBoundary>} />
+            <Route path="/faq" element={<Navigate to="/support#faq" replace />} />
+            <Route path="/help" element={<Navigate to="/support" replace />} />
+            <Route path="/help/install" element={<Navigate to="/support#install" replace />} />
             <Route path="/contractor-spanish" element={<ErrorBoundary><ContractorSpanish /></ErrorBoundary>} />
             <Route path="/climbing-spanish" element={<ErrorBoundary><ClimbingSpanish /></ErrorBoundary>} />
             <Route path="/medical-spanish" element={<ErrorBoundary><MedicalSpanish /></ErrorBoundary>} />
